@@ -1,6 +1,6 @@
 # Web Club Gimnasia
 
-Web informativa del **Club Gimnasia Sagunto** con una zona privada para que las administradoras actualicen los contenidos. Proyecto Intermodular del CFGS Desarrollo de Aplicaciones Web (IES Camp de Morvedre, curso 2026-2027).
+Web informativa del [**Club Gimnasia Sagunto**](https://www.gimnasiasagunto.es/index.html) con una zona privada para que las administradoras actualicen los contenidos. Proyecto Intermodular del CFGS Desarrollo de Aplicaciones Web (IES Camp de Morvedre, curso 2026-2027).
 
 - **Equipo:** VicMac & Co (Alba Vera, Robert Bica y Adrián Hernández)
 - **Entidad:** Club Gimnasia Sagunto (contacto: Adriana Acosta Escamilla)
